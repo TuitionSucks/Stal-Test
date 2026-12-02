@@ -1007,13 +1007,13 @@
     "rank": "master",
     "capacity": 6,
     "protection": 60.000004,
-    "effectiveness": 93,
+    "effectiveness": 95.5,
     "stats": [
       {
         "key": "stalker.artefact_properties.factor.max_weight_bonus",
         "name": "Carry weight",
-        "min": 40,
-        "max": 40,
+        "min": 45,
+        "max": 45,
         "isPositive": true,
         "isPercentage": false,
         "origin": "containers"
@@ -1021,8 +1021,8 @@
       {
         "key": "stalker.artefact_properties.factor.stamina_bonus",
         "name": "Stamina",
-        "min": 55,
-        "max": 55,
+        "min": 30,
+        "max": 30,
         "isPositive": true,
         "isPercentage": true,
         "origin": "containers"
